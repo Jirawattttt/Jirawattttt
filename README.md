@@ -70,7 +70,7 @@ Gmail: koonwat1524@gmail.com | IG: [jirawat1508](https://www.instagram.com/jiraw
 Cloudflare Pages (Frontend) → Render + Docker (FastAPI) → Neon (PostgreSQL) + OpenAI API
 ```
 
-**[Smart Rights Viewer](https://smart-rights-viewer.pages.dev)** · **[Repository](https://github.com/Jirawatttt/RAG_AI_TEXT)**
+**[Smart Rights Viewer](https://smart-rights-viewer.pages.dev)** · **[Repository](https://github.com/Jirawattttt/RAG_AI_TEXT)**
 
 <sub>หมายเหตุ: Backend ใช้แผนฟรี หากไม่มีผู้ใช้งานระยะหนึ่ง การเปิดใช้งานครั้งแรกอาจใช้เวลาประมาณ 1 นาที</sub>
 
@@ -99,7 +99,7 @@ Cloudflare Pages (Frontend) → Render + Docker (FastAPI) → Neon (PostgreSQL) 
 
 `Python` `pandas` `openpyxl` `Google Sheets` `Excel`
 
-**[Repository](https://github.com/Jirawatttt/Data-Clean)**
+**[Repository](https://github.com/Jirawattttt/Data_Script)**
 
 </td>
 <td width="50%" valign="top">
@@ -130,7 +130,7 @@ Cloudflare Pages (Frontend) → Render + Docker (FastAPI) → Neon (PostgreSQL) 
 
 `JavaScript` `Python` `HTML` `CSS`
 
-**[Repository](https://github.com/Jirawatttt/My-Learning)**
+**[Repository](https://github.com/Jirawattttt/My_Learning)**
 
 </td>
 </tr>
